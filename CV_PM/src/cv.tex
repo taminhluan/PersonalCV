@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Roboto Slab}
+\usepackage{geometry}
+\geometry{margin=2cm}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\input{../data/info.tex}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    filecolor=magenta,
+    urlcolor=darkblue,
+}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{\cvname}}\\[0.3cm]
+    \textcolor{gray}{\cvtitle}
+\end{center}
+
+\section*{\textcolor{gray}{Thông tin liên hệ}}
+\begin{itemize}
+    \item \textbf{Email:} \cvemail
+    \item \textbf{Điện thoại:} \cvphone
+    \item \textbf{Địa chỉ:} \cvaddress
+    \item \textbf{Website:} \cvwebsite
+\end{itemize}
+
+\section*{\textcolor{gray}{Tóm tắt chuyên môn}}
+\begin{itemize}
+    \item \textbf{Số năm kinh nghiệm:} Hơn 7 năm trong lĩnh vực phát triển phần mềm và quản lý dự án
+    \item \textbf{Thành tựu nổi bật:}
+    \begin{itemize}
+        \item Phát triển thành công giải pháp về thu thập và quản lý dữ liệu không gian tại Công ty TLGeo cho người dùng phổ thông và các doanh nghiệp tư nhân.
+        \item Phát triển hệ thống lõi theo dõi diễn biến rừng tại công ty GFD cho các dự án cấp tỉnh.
+        \item Giải 3 cuộc thi lập trình ACM 2017, Giải khuyến khích ACM 2016.
+    \end{itemize}
+    \item \textbf{Mục tiêu nghề nghiệp:} Xây dựng và dẫn dắt các đội ngũ kỹ thuật GIS triển khai thành công các dự án quy mô lớn. Kết hợp giữa tư duy giải thuật và năng lực quản trị dự án để mang lại sự hài lòng tối đa cho khách hàng trong cả phân khúc công và tư.
+\end{itemize}
+
+\input{../data/experience.tex}
+\input{../data/education.tex}
+
+\end{document}

@@ -1,0 +1,67 @@
+	Name: Ta Minh Luan
+Date of birth: 25-Nov-1996
+Nationality: Vietnamese
+Contact:
+Address: 173 Trau Quy street, Gia Lam district, Ha Noi, Viet Nam
+Tel: +84 966 810 905; 
+Email: luantm96@gmail.com
+Website: https://taminhluan.github.io/
+	English (Intermediate)
+	Computer Science Engineer at Hanoi University of Industry.
+	    • Consolation prize at ACM Haui 2016 (Algorithm)
+    • Third prize at ACM Haui 2017 (Algorithm)
+(ACM Haui is an algorithmic programming contest for students in Hanoi University of Industry)
+Work Experience:
+    • Software engineer (2 years experience).
+    • Java Developer for  FPT Software company.
+    • Fullstack Developer for GFD company (GIS and Forest).
+    • Solid experiences in Web design, Mobile development, Software development process, Data Scraping, and Teamwork.
+    • Limited skills in Algorithm, Networking, System, Security, and Deep Learning.
+	Job title: Fullstack Developer
+Responsible for:
+    • Developing mobile app for collect tracks
+    • Developing web app to manage drivers (display tracks, statistics )
+Demonstration:
+    • http://grab.gfd.com.vn:8181/
+    • https://play.google.com/store/apps/details?id=com.gfd.geocollect
+	Job title: Fullstack Developer
+Responsible for:
+    • Web design, database, and deployment
+Demonstration:
+    • https://relief.undmt.net/
+    • https://play.google.com/store/apps/details?id=com.gfd.relieftracking
+	Job title: Java Developer
+Responsible for:
+    • Developing mobile app for collecting data based on Kobotoolbox
+Demonstration:
+https://play.google.com/store/apps/details?id=org.gfd.collect.caferedd
+	Job title: Fullstack Developer
+Responsible for:
+    • Web design, database, development, deploy market web app
+    • Mobile design, develop Android app
+Demonstration
+    • https://chonongsan.truongsonxanh.net/#/
+    • https://play.google.com/store/apps/details?id=com.gfd.tsx
+	Job title: Project Manager
+Responsible for:
+    • Leading 2 developers
+    • Backend developers
+    • http://138.197.46.187:1344/#/search
+	Job title: Mobile Developer
+Responsible for:
+    • Tool design and developing Android app.
+Demonstration
+    • https://play.google.com/store/apps/details?id=com.gfd.cropwis
+	Job title: Co-Developer
+Demonstration
+    • https://fmsqn.truongsonxanh.net/login.html
+    • http://fipquangnam.truongsonxanh.net/
+    • http://dds.fpabinhdinh.com.vn/
+    • http://app.vend.my/
+
+	Job title: Java Developer
+Responsible for:
+    • Web Development
+	Job title: Java Developer
+Responsible for:
+    • Web Development 

@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Roboto Slab}
+\usepackage{geometry}
+\geometry{margin=2cm}
+\usepackage{hyperref}
+
+\input{../data/korean_info.tex}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=cyan,
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{\cvname}}\\[0.5cm]
+    \textbf{\cvtitle}\\
+    \hline
+\end{center}
+
+\section*{연락처}
+\begin{itemize}
+    \item 이메일: \cvemail
+    \item 전화: \cvphone
+    \item 주소: \cvaddress
+    \item 웹사이트: \cvwebsite
+\end{itemize}
+
+\section*{목표}
+Java 및 웹 개발 분야에서 2년 이상의 경험을 가진 Fullstack Developer입니다. 웹 디자인, 모바일 개발, 소프트웨어 개발 프로세스, 데이터 스크래핑 및 팀워크에 대한 풍부한 경험을 가지고 있습니다.
+
+\input{../data/korean_experience.tex}
+\input{../data/korean_education.tex}
+\input{../data/korean_skills.tex}
+
+\end{document}
